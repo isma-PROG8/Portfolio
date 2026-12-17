@@ -67,6 +67,7 @@
             <ul>
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#stack">Stack</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
@@ -80,13 +81,14 @@
                 <h2>Desarrollador de Aplicaciones Web</h2>
                 <a href="cv/CV_ISMAEL_GARCIA.pdf" target="_blank"><i class="fa-solid fa-briefcase"></i> Ver CV</a>
                 <div class="inicio-meta">
-                    <span><i class="fa-solid fa-location-dot"></i>📍 Lorca, Murcia, España</span>
-                    <span><i class="fa-solid fa-graduation-cap"></i>📚 Grado Superior Desarrollo de Aplicaciones
+                    <span><i class="fa-solid fa-location-dot"></i> Lorca, Murcia, España</span>
+                    <span><i class="fa-solid fa-graduation-cap"></i> Grado Superior en Desarrollo de Aplicaciones
                         Web</span>
                 </div>
-                <p>Desarrollador web con formación en Java, Spring Boot, JavaScript, HTML, CSS y SQL. He desarrollado
-                    proyectos tanto de backend como de frontend y actualmente busco una oportunidad profesional para
-                    seguir desarrollándome en el sector.</p>
+                <p>Desarrollador web full stack junior, orientado al backend con Java y Spring Boot. He creado APIs
+                    REST con Spring Boot y con Node.js/Express, y frontends con HTML, JavaScript, React y TypeScript.
+                    Actualmente hago prácticas en The Corner Studios y busco una oportunidad profesional para seguir
+                    creciendo en el sector.</p>
             </div>
             <img src="img/imagen cv 1.png" alt="Foto de Ismael García">
 
@@ -96,28 +98,40 @@
             <h2><i class="fa-solid fa-laptop-code"></i> Mi Stack</h2>
             <h3><i class="fa-solid fa-code"></i> Lenguajes de Programación</h3>
             <ul>
-                <li class="java">JAVA</li>
+                <li class="java">Java</li>
+                <li class="javascript">JavaScript</li>
+                <li class="typescript">TypeScript</li>
                 <li>SQL</li>
-                <li class="javascript">JAVASCRIPT</li>
-                <li>PostgreSQL</li>
-                
             </ul>
             <h3><i class="fa-solid fa-code-branch"></i> Backend</h3>
             <ul>
                 <li class="spring">Spring Boot</li>
-                <li>Hibernate</li>
                 <li class="spring">Spring Data JPA</li>
+                <li class="spring">Spring Security + JWT</li>
+                <li>Hibernate</li>
                 <li>Lombok</li>
-                <li class="apis">Apis REST</li>
+                <li class="node">Node.js</li>
+                <li>Express</li>
+                <li class="apis">APIs REST</li>
             </ul>
             <h3><i class="fa-solid fa-display"></i> Frontend</h3>
             <ul>
                 <li class="html">HTML5</li>
                 <li class="css">CSS3</li>
+                <li class="tailwind">Tailwind CSS</li>
                 <li class="javascript">JavaScript</li>
+                <li class="react">React</li>
+                <li class="typescript">TypeScript</li>
+                <li>Vite</li>
             </ul>
-            <h3><i class="fa-solid fa-gears"></i> Herramientas</h3>
-
+            <h3><i class="fa-solid fa-database"></i> Bases de datos</h3>
+            <ul>
+                <li>MySQL</li>
+                <li>PostgreSQL</li>
+                <li class="neon">Neon</li>
+                <li>Prisma</li>
+            </ul>
+            <h3><i class="fa-solid fa-gears"></i> Herramientas y metodología</h3>
             <ul>
                 <li class="git">Git</li>
                 <li>GitHub</li>
@@ -125,37 +139,107 @@
                 <li>IntelliJ IDEA</li>
                 <li class="vscode">Visual Studio Code</li>
                 <li class="vercel">Vercel</li>
-                <li class="neon">Neon</li>
+                <li class="trello">Trello</li>
+                <li>Kanban / Agile</li>
             </ul>
         </section>
+        <section id="experiencia" class="seccion-card">
+            <h2><i class="fa-solid fa-briefcase"></i> Experiencia</h2>
+            <div class="experiencia-item">
+                <h3>Desarrollador web en prácticas — The Corner Studios</h3>
+                <p class="experiencia-meta">Diciembre 2026 – Actualidad · Remoto</p>
+                <p>Bootcamp práctico de desarrollo full stack para finalizar el Grado Superior en DAW, trabajando con
+                    Git (flujo main ← dev ← ramas de trabajo), tableros Kanban en Trello y entregas revisadas por el
+                    tutor.</p>
+                <ul>
+                    <li>TaskFlow: app de tareas con HTML, Tailwind y JavaScript, y API REST propia con Node.js y Express.</li>
+                    <li>Integración de herramientas de IA en el flujo de trabajo, documentada en el proyecto.</li>
+                    <li>Laboratorios de TypeScript y React.</li>
+                    <li>NoteCart: aplicación full stack propia con React, TypeScript y Express, desplegada en Vercel.</li>
+                </ul>
+            </div>
+            <div class="experiencia-item">
+                <h3>Proyecto Fin de Grado — Decarton (en equipo)</h3>
+                <p class="experiencia-meta">2026 · Equipo de 4 personas</p>
+                <p>Responsable de parte del backend en Java y Spring Boot y del login. Trabajo en equipo con ramas
+                    por área, Pull Requests a dev y tareas organizadas en Trello.</p>
+            </div>
+        </section>
         <section id="proyectos" class="seccion-card">
-            <h2>Proyectos</h2>
+            <h2><i class="fa-solid fa-folder-open"></i> Proyectos</h2>
             <div class="proyectos-grid">
-                <article>
-                    <span class="proyecto-icono">
-                        <i class="fa-solid fa-calendar"></i>
-                    </span>
-                    <h3>Backend app Citas</h3>
-                    <p>Backend desarrollado con Java y Spring Boot para la gestión de citas de un gimnasio. Incluye API REST, autenticación mediante JWT, DTOs y persistencia de datos, siguiendo una arquitectura organizada por capas.</p>
-                    <a href="https://github.com/isma-PROG8/citas-backend" target="_blank">Repositorio en GitHub</a>
+                <article class="proyecto-destacado">
+                    <span class="proyecto-icono"><i class="fa-solid fa-cart-shopping"></i></span>
+                    <h3>NoteCart — Tu lista de la compra, siempre contigo</h3>
+                    <p>Aplicación full stack de lista de la compra pensada para personas de 50 años en adelante. Al
+                        apuntar un producto, el servidor lo clasifica automáticamente en una de 17 secciones del
+                        supermercado para hacer la compra pasillo a pasillo. Incluye modo compra con barra de progreso
+                        e historial de compras.</p>
+                    <ul class="proyecto-puntos">
+                        <li>Frontend con React, TypeScript, Tailwind CSS, React Router y Vite: componentes, contexto,
+                            hooks propios y capa de red tipada.</li>
+                        <li>Backend con Node.js, Express 5 y TypeScript, organizado por capas (rutas, controladores,
+                            servicios) con middleware de errores en JSON.</li>
+                        <li>Desplegada en Vercel (frontend estático y API como función serverless).</li>
+                        <li>Metodología Agile con tablero Kanban en Trello y una rama de Git por cada parte.</li>
+                    </ul>
+                    <p class="tecnologias">React · TypeScript · Tailwind CSS · Node.js · Express · Vite · Vercel · Trello</p>
+                    <a href="https://notecart-psi.vercel.app" target="_blank">Ver demo web</a>
+                    <a href="https://github.com/isma-PROG8/notecart" target="_blank">Repositorio en GitHub</a>
+                    <a href="https://trello.com/b/5rlw9Wk7/notecart" target="_blank">Tablero Trello</a>
                 </article>
                 <article>
-                    <span class="proyecto-icono">
-                        <i class="fa-solid fa-person-running"></i>
-                    </span>
+                    <span class="proyecto-icono"><i class="fa-solid fa-list-check"></i></span>
+                    <h3>TaskFlow</h3>
+                    <p>Gestor de tareas con filtros, búsqueda, edición y estadísticas en tiempo real. Frontend con
+                        HTML, Tailwind y JavaScript accesible (ARIA) y API REST propia con Node.js y Express (GET, POST,
+                        PATCH y DELETE), arquitectura por capas y colección de Postman.</p>
+                    <p class="tecnologias">HTML · Tailwind · JavaScript · Node.js · Express</p>
+                    <a href="https://taskflow-two-chi-75.vercel.app" target="_blank">Ver demo web</a>
+                    <a href="https://github.com/isma-PROG8/TaskFlow" target="_blank">Repositorio en GitHub</a>
+                </article>
+                <article>
+                    <span class="proyecto-icono"><i class="fa-solid fa-store"></i></span>
+                    <h3>Decarton (TFG)</h3>
+                    <p>Proyecto Fin de Grado en equipo: aplicación interna para gestionar una tienda de deportes con
+                        control de stock, precios y reposición, y roles de administrador y
+                        trabajador. Me encargué de parte del backend (DTOs, excepciones, configuración, datos iniciales
+                        y login).</p>
+                    <p class="tecnologias">Java · Spring Boot · Spring Data JPA · Lombok · Git · Trello</p>
+                </article>
+                <article>
+                    <span class="proyecto-icono"><i class="fa-solid fa-calendar"></i></span>
+                    <h3>Citas Gimnasio — Backend</h3>
+                    <p>API REST para gestionar las citas de un gimnasio: usuarios, servicios, horarios y citas.
+                        Autenticación con Spring Security y JWT, contraseñas cifradas con BCrypt, DTOs, validaciones y
+                        manejo global de excepciones, con arquitectura por capas.</p>
+                    <p class="tecnologias">Java · Spring Boot · Spring Security · JWT · JPA · MySQL</p>
+                    <a href="https://github.com/isma-PROG8/citas-backend-full" target="_blank">Repositorio en GitHub</a>
+                </article>
+                <article>
+                    <span class="proyecto-icono"><i class="fa-solid fa-person-running"></i></span>
                     <h3>Open Running Backend</h3>
-                    <p>API REST desarrollada con Java y Spring Boot para gestionar eventos de running. Permite consultar y administrar información de carreras mediante operaciones CRUD, utilizando MySQL como base de datos y JPA para la persistencia.</p>
-                    <a href="https://github.com/isma-PROG8/Open-Running-Backend" target="_blank">Repositorio en
-                        GitHub</a>
+                    <p>API REST para gestionar eventos de running con operaciones CRUD, cuatro entidades JPA
+                        relacionadas y arquitectura por capas.</p>
+                    <p class="tecnologias">Java · Spring Boot · JPA · MySQL</p>
+                    <a href="https://github.com/isma-PROG8/Open-Running-Backend" target="_blank">Repositorio en GitHub</a>
                 </article>
                 <article>
-                    <span class="proyecto-icono">
-                        <i class="fa-solid fa-laptop-code"></i>
-                    </span>
+                    <span class="proyecto-icono"><i class="fa-solid fa-laptop-code"></i></span>
                     <h3>Open Running Frontend</h3>
-                    <p>Aplicación web desarrollada con HTML, CSS y JavaScript que consume la API REST de Open Running. Permite consultar y mostrar dinámicamente la información de las carreras obtenida desde el backend.</p>
-                    <a href="https://github.com/isma-PROG8/Open-Running-Frontend" target="_blank">Repositorio en
-                        GitHub</a>
+                    <p>Aplicación web que consume la API de Open Running y muestra dinámicamente la información de las
+                        carreras obtenida del backend.</p>
+                    <p class="tecnologias">HTML · CSS · JavaScript · Fetch API</p>
+                    <a href="https://github.com/isma-PROG8/Open-Running-Frontend" target="_blank">Repositorio en GitHub</a>
+                </article>
+                <article>
+                    <span class="proyecto-icono"><i class="fa-brands fa-react"></i></span>
+                    <h3>Laboratorios TypeScript y React</h3>
+                    <p>Ejercicios prácticos del bootcamp: tipado, funciones y tipos avanzados en TypeScript, y primeros
+                        componentes en React, trabajados con ramas por laboratorio.</p>
+                    <p class="tecnologias">TypeScript · React</p>
+                    <a href="https://github.com/isma-PROG8/typescript" target="_blank">Repo TypeScript</a>
+                    <a href="https://github.com/isma-PROG8/react" target="_blank">Repo React</a>
                 </article>
                 <article class="proyecto-destacado">
                     <span class="proyecto-icono"><i class="fa-solid fa-shirt"></i></span>
@@ -202,7 +286,8 @@
                     </table>
                     <p>Lecciones: entender las limitaciones del entorno serverless, leer logs de verdad para
                         diagnosticar (401 ≠ 429 ≠ 500), y que "funciona en mi PC" es solo el 20% del trabajo.</p>
-                    <a href="https://vistamodels-zqu2.vercel.app/" target="_blank">Ver demo web  </a>
+                    <p class="tecnologias">Next.js · TypeScript · Prisma · PostgreSQL (Neon) · Google Gemini · Vercel</p>
+                    <a href="https://vistamodels-zqu2.vercel.app/" target="_blank">Ver demo web</a>
                     <a href="https://github.com/isma-PROG8/vistamodels" target="_blank">Repositorio en GitHub</a>
                 </article>
             </div>
@@ -226,4 +311,4 @@
     </footer>
 </body>
 
-</html>
+</html>
