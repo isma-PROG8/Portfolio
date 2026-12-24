@@ -4,311 +4,315 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ismael García · Desarrollador Full Stack Junior</title>
+    <meta name="description" content="Portfolio de Ismael García, desarrollador full stack junior con Java, Spring Boot, Node.js, React y Next.js.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/styles.css">
-    <title>Portfolio-Ismael García</title>
 </head>
 
 <body>
-    <div class="matrix">
-        <div class="code code1">
-            public class Main { }<br>
-            if (user != null)<br>
-            return true;<br>
-            System.out.println();<br>
-            @Override<br>
-            private String name;<br>
-            SELECT * FROM users;<br>
-            0101010101<br>
+    <header class="cabecera">
+        <div class="contenedor cabecera-contenido">
+            <a href="#inicio" class="logo"><span class="logo-marca">&lt;/&gt;</span> Ismael García</a>
+            <button class="menu-boton" id="menu-boton" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="menu" id="menu">
+                <a href="#proyectos">Proyectos</a>
+                <a href="#experiencia">Experiencia</a>
+                <a href="#stack">Stack</a>
+                <a href="#contacto" class="menu-destacado">Contacto</a>
+            </nav>
         </div>
-
-        <div class="code code2">
-            public static void main<br>
-            boolean active = true;<br>
-            while (running)<br>
-            SpringBootApplication<br>
-            @GetMapping("/users")<br>
-            return ResponseEntity.ok();<br>
-            SELECT id, name<br>
-            FROM usuarios;<br>
-            1010010110<br>
-        </div>
-
-        <div class="code code3">
-
-            function test() { }<br>
-            const user = {};<br>
-            API / localhost<br>
-            HTTP 200 OK<br>
-            git push origin main<br>
-            git commit -m<br>
-            0100101010<br>
-        </div>
-
-        <div class="code code4">
-            class Usuario { }<br>
-            private Long id;<br>
-            public String getName()<br>
-            @Autowired<br>
-            @Service<br>
-            @Repository<br>
-            SELECT * FROM alumnos;<br>
-            INSERT INTO users<br>
-            1010101001<br>
-        </div>
-    </div>
-    <header>
-        <i class="fa-solid fa-code" id="menu-icon"></i>
-        <h1>Ismael García</h1>
-
-        <nav>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#stack">Stack</a></li>
-                <li><a href="#experiencia">Experiencia</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
     </header>
+
     <main>
-        <div class="cable"></div>
-
-        <section id="inicio" class="seccion-card">
-            <div class="inicio-texto">
-                <h2>Desarrollador de Aplicaciones Web</h2>
-                <a href="cv/CV_ISMAEL_GARCIA.pdf" target="_blank"><i class="fa-solid fa-briefcase"></i> Ver CV</a>
-                <div class="inicio-meta">
-                    <span><i class="fa-solid fa-location-dot"></i> Lorca, Murcia, España</span>
-                    <span><i class="fa-solid fa-graduation-cap"></i> Grado Superior en Desarrollo de Aplicaciones
-                        Web</span>
+        <!-- INICIO -->
+        <section id="inicio" class="hero">
+            <div class="contenedor hero-contenido">
+                <div class="hero-texto">
+                    <p class="disponible"><span class="punto"></span> Disponible para trabajar</p>
+                    <h1>Hola, soy Ismael.<br><span class="degradado">Desarrollador Full Stack Junior.</span></h1>
+                    <p class="hero-descripcion">Creo aplicaciones web completas: APIs REST con <strong>Java y Spring
+                            Boot</strong> o <strong>Node.js y Express</strong>, y frontends con <strong>React</strong> y
+                        <strong>Next.js</strong>. Ahora mismo hago prácticas en remoto en un equipo de desarrollo y busco
+                        mi primera oportunidad profesional.</p>
+                    <div class="hero-botones">
+                        <a href="#proyectos" class="boton boton-principal">Ver proyectos <i class="fa-solid fa-arrow-down"></i></a>
+                        <a href="cv/CV_ISMAEL_GARCIA.pdf" target="_blank" class="boton boton-secundario"><i class="fa-solid fa-file-arrow-down"></i> Descargar CV</a>
+                    </div>
+                    <div class="hero-meta">
+                        <span><i class="fa-solid fa-location-dot"></i> Lorca, Murcia</span>
+                        <span><i class="fa-solid fa-graduation-cap"></i> Técnico Superior en DAW</span>
+                        <span><i class="fa-solid fa-house-laptop"></i> Remoto o presencial en Murcia</span>
+                    </div>
+                    <div class="hero-redes">
+                        <a href="https://github.com/isma-PROG8" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/ismael-garc%C3%ADa-25a944328/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="mailto:ismael30498@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
                 </div>
-                <p>Desarrollador web full stack junior, orientado al backend con Java y Spring Boot. He creado APIs
-                    REST con Spring Boot y con Node.js/Express, y frontends con HTML, JavaScript, React y TypeScript.
-                    Actualmente hago prácticas en The Corner Studios y busco una oportunidad profesional para seguir
-                    creciendo en el sector.</p>
+                <div class="hero-foto">
+                    <img src="img/foto.jpg" alt="Foto de Ismael García" width="600" height="800">
+                    <div class="hero-codigo">
+                        <span class="c-palabra">const</span> ismael = {<br>
+                        &nbsp;&nbsp;rol: <span class="c-texto">"Full Stack"</span>,<br>
+                        &nbsp;&nbsp;stack: [<span class="c-texto">"Java"</span>, <span class="c-texto">"React"</span>],<br>
+                        &nbsp;&nbsp;disponible: <span class="c-palabra">true</span><br>
+                        };
+                    </div>
+                </div>
             </div>
-            <img src="img/imagen cv 1.png" alt="Foto de Ismael García">
+        </section>
 
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="seccion">
+            <div class="contenedor">
+                <p class="seccion-etiqueta">01 · Proyectos</p>
+                <h2 class="seccion-titulo">Lo que he construido</h2>
+                <p class="seccion-intro">Proyectos desplegados y en producción, de la idea al despliegue en Vercel.</p>
 
-        </section>
-        <section id="stack" class="seccion-card">
-            <h2><i class="fa-solid fa-laptop-code"></i> Mi Stack</h2>
-            <h3><i class="fa-solid fa-code"></i> Lenguajes de Programación</h3>
-            <ul>
-                <li class="java">Java</li>
-                <li class="javascript">JavaScript</li>
-                <li class="typescript">TypeScript</li>
-                <li>SQL</li>
-            </ul>
-            <h3><i class="fa-solid fa-code-branch"></i> Backend</h3>
-            <ul>
-                <li class="spring">Spring Boot</li>
-                <li class="spring">Spring Data JPA</li>
-                <li class="spring">Spring Security + JWT</li>
-                <li>Hibernate</li>
-                <li>Lombok</li>
-                <li class="node">Node.js</li>
-                <li>Express</li>
-                <li class="apis">APIs REST</li>
-            </ul>
-            <h3><i class="fa-solid fa-display"></i> Frontend</h3>
-            <ul>
-                <li class="html">HTML5</li>
-                <li class="css">CSS3</li>
-                <li class="tailwind">Tailwind CSS</li>
-                <li class="javascript">JavaScript</li>
-                <li class="react">React</li>
-                <li class="typescript">TypeScript</li>
-                <li>Vite</li>
-            </ul>
-            <h3><i class="fa-solid fa-database"></i> Bases de datos</h3>
-            <ul>
-                <li>MySQL</li>
-                <li>PostgreSQL</li>
-                <li class="neon">Neon</li>
-                <li>Prisma</li>
-            </ul>
-            <h3><i class="fa-solid fa-gears"></i> Herramientas y metodología</h3>
-            <ul>
-                <li class="git">Git</li>
-                <li>GitHub</li>
-                <li class="postman">Postman</li>
-                <li>IntelliJ IDEA</li>
-                <li class="vscode">Visual Studio Code</li>
-                <li class="vercel">Vercel</li>
-                <li class="trello">Trello</li>
-                <li>Kanban / Agile</li>
-            </ul>
-        </section>
-        <section id="experiencia" class="seccion-card">
-            <h2><i class="fa-solid fa-briefcase"></i> Experiencia</h2>
-            <div class="experiencia-item">
-                <h3>Desarrollador web en prácticas — The Corner Studios</h3>
-                <p class="experiencia-meta">Diciembre 2026 – Actualidad · Remoto</p>
-                <p>Bootcamp práctico de desarrollo full stack para finalizar el Grado Superior en DAW, trabajando con
-                    Git (flujo main ← dev ← ramas de trabajo), tableros Kanban en Trello y entregas revisadas por el
-                    tutor.</p>
-                <ul>
-                    <li>TaskFlow: app de tareas con HTML, Tailwind y JavaScript, y API REST propia con Node.js y Express.</li>
-                    <li>Integración de herramientas de IA en el flujo de trabajo, documentada en el proyecto.</li>
-                    <li>Laboratorios de TypeScript y React.</li>
-                    <li>NoteCart: aplicación full stack propia con React, TypeScript y Express, desplegada en Vercel.</li>
-                </ul>
-            </div>
-            <div class="experiencia-item">
-                <h3>Proyecto Fin de Grado — Decarton (en equipo)</h3>
-                <p class="experiencia-meta">2026 · Equipo de 4 personas</p>
-                <p>Responsable de parte del backend en Java y Spring Boot y del login. Trabajo en equipo con ramas
-                    por área, Pull Requests a dev y tareas organizadas en Trello.</p>
-            </div>
-        </section>
-        <section id="proyectos" class="seccion-card">
-            <h2><i class="fa-solid fa-folder-open"></i> Proyectos</h2>
-            <div class="proyectos-grid">
-                <article class="proyecto-destacado">
-                    <span class="proyecto-icono"><i class="fa-solid fa-cart-shopping"></i></span>
-                    <h3>NoteCart — Tu lista de la compra, siempre contigo</h3>
-                    <p>Aplicación full stack de lista de la compra pensada para personas de 50 años en adelante. Al
-                        apuntar un producto, el servidor lo clasifica automáticamente en una de 17 secciones del
-                        supermercado para hacer la compra pasillo a pasillo. Incluye modo compra con barra de progreso
-                        e historial de compras.</p>
-                    <ul class="proyecto-puntos">
-                        <li>Frontend con React, TypeScript, Tailwind CSS, React Router y Vite: componentes, contexto,
-                            hooks propios y capa de red tipada.</li>
-                        <li>Backend con Node.js, Express 5 y TypeScript, organizado por capas (rutas, controladores,
-                            servicios) con middleware de errores en JSON.</li>
-                        <li>Desplegada en Vercel (frontend estático y API como función serverless).</li>
-                        <li>Metodología Agile con tablero Kanban en Trello y una rama de Git por cada parte.</li>
-                    </ul>
-                    <p class="tecnologias">React · TypeScript · Tailwind CSS · Node.js · Express · Vite · Vercel · Trello</p>
-                    <a href="https://notecart-psi.vercel.app" target="_blank">Ver demo web</a>
-                    <a href="https://github.com/isma-PROG8/notecart" target="_blank">Repositorio en GitHub</a>
-                    <a href="https://trello.com/b/5rlw9Wk7/notecart" target="_blank">Tablero Trello</a>
+                <article class="proyecto-grande">
+                    <a href="https://los-artesanos-chi.vercel.app" target="_blank" class="proyecto-imagen">
+                        <img src="img/artesanos.jpg" alt="Captura de la web Carpintería Los Artesanos" loading="lazy" width="960" height="600">
+                    </a>
+                    <div class="proyecto-info">
+                        <span class="proyecto-nuevo">Nuevo</span>
+                        <h3>Los Artesanos — web de carpintería</h3>
+                        <p>Web corporativa para un taller de carpintería artesanal: inicio, sobre nosotros, galería de
+                            proyectos con página de detalle y formulario de contacto.</p>
+                        <ul class="proyecto-puntos">
+                            <li>Next.js 16 con App Router, Server Components y rutas dinámicas con generateStaticParams.</li>
+                            <li>ISR en la galería, Server Action con validación y Suspense con esqueletos de carga.</li>
+                            <li>Más de 90 en las cuatro áreas de Lighthouse (móvil) gracias a next/image y next/font.</li>
+                        </ul>
+                        <div class="etiquetas">
+                            <span>Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Tailwind CSS 4</span><span>Shadcn UI</span>
+                        </div>
+                        <div class="proyecto-enlaces">
+                            <a href="https://los-artesanos-chi.vercel.app" target="_blank" class="boton boton-principal boton-pequeno"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver web</a>
+                            <a href="https://github.com/isma-PROG8/los-artesanos" target="_blank" class="boton boton-secundario boton-pequeno"><i class="fa-brands fa-github"></i> Código</a>
+                        </div>
+                    </div>
                 </article>
-                <article>
-                    <span class="proyecto-icono"><i class="fa-solid fa-list-check"></i></span>
-                    <h3>TaskFlow</h3>
-                    <p>Gestor de tareas con filtros, búsqueda, edición y estadísticas en tiempo real. Frontend con
-                        HTML, Tailwind y JavaScript accesible (ARIA) y API REST propia con Node.js y Express (GET, POST,
-                        PATCH y DELETE), arquitectura por capas y colección de Postman.</p>
-                    <p class="tecnologias">HTML · Tailwind · JavaScript · Node.js · Express</p>
-                    <a href="https://taskflow-two-chi-75.vercel.app" target="_blank">Ver demo web</a>
-                    <a href="https://github.com/isma-PROG8/TaskFlow" target="_blank">Repositorio en GitHub</a>
-                </article>
-                <article>
-                    <span class="proyecto-icono"><i class="fa-solid fa-store"></i></span>
-                    <h3>Decarton (TFG)</h3>
-                    <p>Proyecto Fin de Grado en equipo: aplicación interna para gestionar una tienda de deportes con
-                        control de stock, precios y reposición, y roles de administrador y
-                        trabajador. Me encargué de parte del backend (DTOs, excepciones, configuración, datos iniciales
-                        y login).</p>
-                    <p class="tecnologias">Java · Spring Boot · Spring Data JPA · Lombok · Git · Trello</p>
-                </article>
-                <article>
-                    <span class="proyecto-icono"><i class="fa-solid fa-calendar"></i></span>
-                    <h3>Citas Gimnasio — Backend</h3>
-                    <p>API REST para gestionar las citas de un gimnasio: usuarios, servicios, horarios y citas.
-                        Autenticación con Spring Security y JWT, contraseñas cifradas con BCrypt, DTOs, validaciones y
-                        manejo global de excepciones, con arquitectura por capas.</p>
-                    <p class="tecnologias">Java · Spring Boot · Spring Security · JWT · JPA · MySQL</p>
-                    <a href="https://github.com/isma-PROG8/citas-backend-full" target="_blank">Repositorio en GitHub</a>
-                </article>
-                <article>
-                    <span class="proyecto-icono"><i class="fa-solid fa-person-running"></i></span>
-                    <h3>Open Running Backend</h3>
-                    <p>API REST para gestionar eventos de running con operaciones CRUD, cuatro entidades JPA
-                        relacionadas y arquitectura por capas.</p>
-                    <p class="tecnologias">Java · Spring Boot · JPA · MySQL</p>
-                    <a href="https://github.com/isma-PROG8/Open-Running-Backend" target="_blank">Repositorio en GitHub</a>
-                </article>
-                <article>
-                    <span class="proyecto-icono"><i class="fa-solid fa-laptop-code"></i></span>
-                    <h3>Open Running Frontend</h3>
-                    <p>Aplicación web que consume la API de Open Running y muestra dinámicamente la información de las
-                        carreras obtenida del backend.</p>
-                    <p class="tecnologias">HTML · CSS · JavaScript · Fetch API</p>
-                    <a href="https://github.com/isma-PROG8/Open-Running-Frontend" target="_blank">Repositorio en GitHub</a>
-                </article>
-                <article>
-                    <span class="proyecto-icono"><i class="fa-brands fa-react"></i></span>
-                    <h3>Laboratorios TypeScript y React</h3>
-                    <p>Ejercicios prácticos del bootcamp: tipado, funciones y tipos avanzados en TypeScript, y primeros
-                        componentes en React, trabajados con ramas por laboratorio.</p>
-                    <p class="tecnologias">TypeScript · React</p>
-                    <a href="https://github.com/isma-PROG8/typescript" target="_blank">Repo TypeScript</a>
-                    <a href="https://github.com/isma-PROG8/react" target="_blank">Repo React</a>
-                </article>
-                <article class="proyecto-destacado">
-                    <span class="proyecto-icono"><i class="fa-solid fa-shirt"></i></span>
-                    <h3>VistaModels — AI Try-On Studio</h3>
-                    <p>Web de virtual try-on para moda — subes una prenda, eliges un modelo ficticio y la IA genera la
-                        foto editorial del look.</p>
 
-                    <p>Punto de partida: la base del código se generó con asistentes de IA. Mi trabajo fue convertirla
-                        en un producto real: despliegue, integraciones, migraciones, fiabilidad y operación.</p>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Área</th>
-                                <th>Detalle</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>🚀 Despliegue y CI/CD</td>
-                                <td>Pipeline automático: cada git push dispara build + deploy en Vercel. Secretos y
-                                    variables de entorno configurados en local y producción</td>
-                            </tr>
-                            <tr>
-                                <td>🗄️ Migración de base de datos</td>
-                                <td>SQLite → PostgreSQL gestionado (Neon) con Prisma: necesaria porque el disco no
-                                    persiste en plataformas serverless</td>
-                            </tr>
-                            <tr>
-                                <td>🤖 Migración de proveedor de IA</td>
-                                <td>De Z.ai a Google Gemini por criterios de coste/disponibilidad: integración REST
-                                    multi-imagen con reintentos y diagnóstico (401/403/429)</td>
-                            </tr>
-                            <tr>
-                                <td>🖼️ Arquitectura serverless de imágenes</td>
-                                <td>El diseño original escribía fotos en disco (imposible en Vercel): las moví a
-                                    PostgreSQL con una API dinámica que las sirve y las expira a las 24h</td>
-                            </tr>
-                            <tr>
-                                <td>🛡️ Fiabilidad y coste</td>
-                                <td>Reintentos automáticos en generación, límite de tamaño de subidas, consultas con
-                                    select para no cargar megabytes en listados</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                    <p>Lecciones: entender las limitaciones del entorno serverless, leer logs de verdad para
-                        diagnosticar (401 ≠ 429 ≠ 500), y que "funciona en mi PC" es solo el 20% del trabajo.</p>
-                    <p class="tecnologias">Next.js · TypeScript · Prisma · PostgreSQL (Neon) · Google Gemini · Vercel</p>
-                    <a href="https://vistamodels-zqu2.vercel.app/" target="_blank">Ver demo web</a>
-                    <a href="https://github.com/isma-PROG8/vistamodels" target="_blank">Repositorio en GitHub</a>
+                <article class="proyecto-grande proyecto-invertido">
+                    <a href="https://notecart-psi.vercel.app" target="_blank" class="proyecto-imagen">
+                        <img src="img/notecart.jpg" alt="Captura de la app NoteCart en el móvil" loading="lazy" width="960" height="600">
+                    </a>
+                    <div class="proyecto-info">
+                        <h3>NoteCart — tu lista de la compra, siempre contigo</h3>
+                        <p>App full stack de lista de la compra pensada para mayores de 50 años. Al apuntar un producto,
+                            el servidor lo clasifica en su sección del supermercado para comprar pasillo a pasillo.</p>
+                        <ul class="proyecto-puntos">
+                            <li>Frontend con React, TypeScript y Vite: contexto, hooks propios y capa de red tipada.</li>
+                            <li>API REST con Express 5 por capas y base de datos PostgreSQL en Neon.</li>
+                            <li>Lista compartida con código, modo compra con progreso e historial.</li>
+                        </ul>
+                        <div class="etiquetas">
+                            <span>React</span><span>TypeScript</span><span>Express</span><span>PostgreSQL</span><span>Vercel</span>
+                        </div>
+                        <div class="proyecto-enlaces">
+                            <a href="https://notecart-psi.vercel.app" target="_blank" class="boton boton-principal boton-pequeno"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver app</a>
+                            <a href="https://github.com/isma-PROG8/notecart" target="_blank" class="boton boton-secundario boton-pequeno"><i class="fa-brands fa-github"></i> Código</a>
+                            <a href="https://trello.com/b/5rlw9Wk7/notecart" target="_blank" class="boton boton-secundario boton-pequeno"><i class="fa-brands fa-trello"></i> Trello</a>
+                        </div>
+                    </div>
                 </article>
+
+                <article class="proyecto-grande">
+                    <a href="https://vistamodels-zqu2.vercel.app/" target="_blank" class="proyecto-imagen">
+                        <img src="img/vistamodels.jpg" alt="Captura de la web VistaModels" loading="lazy" width="960" height="600">
+                    </a>
+                    <div class="proyecto-info">
+                        <h3>VistaModels — AI Try-On Studio</h3>
+                        <p>Probador virtual de moda: subes una prenda, eliges un modelo ficticio y la IA genera la foto
+                            editorial. La base se generó con IA; mi trabajo fue convertirla en un producto real.</p>
+                        <ul class="proyecto-puntos">
+                            <li>Despliegue con CI/CD en Vercel y migración de SQLite a PostgreSQL (Neon) con Prisma.</li>
+                            <li>Integración de Google Gemini con reintentos y diagnóstico de errores 401, 429 y 500.</li>
+                            <li>Imágenes servidas desde la base de datos con caducidad de 24 h (entorno serverless).</li>
+                        </ul>
+                        <div class="etiquetas">
+                            <span>Next.js</span><span>TypeScript</span><span>Prisma</span><span>Gemini API</span><span>Neon</span>
+                        </div>
+                        <div class="proyecto-enlaces">
+                            <a href="https://vistamodels-zqu2.vercel.app/" target="_blank" class="boton boton-principal boton-pequeno"><i class="fa-solid fa-arrow-up-right-from-square"></i> Ver web</a>
+                            <a href="https://github.com/isma-PROG8/vistamodels" target="_blank" class="boton boton-secundario boton-pequeno"><i class="fa-brands fa-github"></i> Código</a>
+                        </div>
+                    </div>
+                </article>
+
+                <h3 class="subtitulo">Más proyectos</h3>
+                <div class="proyectos-rejilla">
+                    <article class="tarjeta">
+                        <img src="img/taskflow.jpg" alt="Captura de TaskFlow" loading="lazy" class="tarjeta-imagen" width="960" height="600">
+                        <h4><i class="fa-solid fa-list-check"></i> TaskFlow</h4>
+                        <p>Gestor de tareas con filtros, búsqueda y estadísticas. Frontend accesible y API REST propia con
+                            Node.js y Express.</p>
+                        <div class="etiquetas"><span>JavaScript</span><span>Tailwind</span><span>Express</span></div>
+                        <div class="tarjeta-enlaces">
+                            <a href="https://taskflow-two-chi-75.vercel.app" target="_blank">Demo <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="https://github.com/isma-PROG8/TaskFlow" target="_blank">Código <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <span class="tarjeta-icono"><i class="fa-solid fa-store"></i></span>
+                        <h4>Decarton (TFG)</h4>
+                        <p>Gestión interna de una tienda de deportes en equipo de 4: stock, precios, reposición y roles. Me
+                            encargué de parte del backend y del login.</p>
+                        <div class="etiquetas"><span>Java</span><span>Spring Boot</span><span>JPA</span></div>
+                    </article>
+                    <article class="tarjeta">
+                        <span class="tarjeta-icono"><i class="fa-solid fa-dumbbell"></i></span>
+                        <h4>Citas Gimnasio — API</h4>
+                        <p>API REST de citas con Spring Security y JWT, contraseñas con BCrypt, DTOs y manejo global de
+                            excepciones.</p>
+                        <div class="etiquetas"><span>Java</span><span>Spring Security</span><span>JWT</span></div>
+                        <div class="tarjeta-enlaces">
+                            <a href="https://github.com/isma-PROG8/citas-backend-full" target="_blank">Código <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <span class="tarjeta-icono"><i class="fa-solid fa-person-running"></i></span>
+                        <h4>Open Running</h4>
+                        <p>App de eventos de running con backend Spring Boot (4 entidades JPA) y frontend que consume la
+                            API con fetch.</p>
+                        <div class="etiquetas"><span>Spring Boot</span><span>MySQL</span><span>JavaScript</span></div>
+                        <div class="tarjeta-enlaces">
+                            <a href="https://github.com/isma-PROG8/Open-Running-Backend" target="_blank">Backend <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="https://github.com/isma-PROG8/Open-Running-Frontend" target="_blank">Frontend <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <span class="tarjeta-icono"><i class="fa-brands fa-react"></i></span>
+                        <h4>Laboratorios TypeScript y React</h4>
+                        <p>Ejercicios del bootcamp: tipado y tipos avanzados en TypeScript y primeros componentes en React,
+                            con una rama por laboratorio.</p>
+                        <div class="etiquetas"><span>TypeScript</span><span>React</span></div>
+                        <div class="tarjeta-enlaces">
+                            <a href="https://github.com/isma-PROG8/typescript" target="_blank">TypeScript <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="https://github.com/isma-PROG8/react" target="_blank">React <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
-        <section id="contacto" class="seccion-card">
-            <h2>Contacto</h2>
-            <p>Si quieres ponerte en contacto conmigo, puedes enviarme un correo electrónico a
-                <a href="mailto:ismael30498@gmail.com"><i class="fa-solid fa-envelope"></i> ismael30498@gmail.com</a>
-            </p>
-            <ul>
-                <li><a href="https://github.com/isma-PROG8" target="_blank"><i class="fa-brands fa-github"></i>
-                        GitHub</a></li>
-                <li><a href="https://www.linkedin.com/in/ismael-garc%C3%ADa-25a944328/" target="_blank"><i
-                            class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
-            </ul>
+
+        <!-- EXPERIENCIA -->
+        <section id="experiencia" class="seccion seccion-alterna">
+            <div class="contenedor">
+                <p class="seccion-etiqueta">02 · Experiencia</p>
+                <h2 class="seccion-titulo">Dónde he trabajado</h2>
+                <div class="linea-tiempo">
+                    <div class="hito">
+                        <span class="hito-fecha">Dic 2026 — Actualidad · Remoto</span>
+                        <h3>Desarrollador Web Full Stack (prácticas) · The Corner Studios</h3>
+                        <p>Bootcamp por fases con entregas revisadas por el tutor, trabajando con Git (main ← dev ← ramas de
+                            trabajo), Trello y metodología ágil.</p>
+                        <ul>
+                            <li>TaskFlow: frontend accesible y API REST con Node.js y Express.</li>
+                            <li>NoteCart: app full stack con React, TypeScript, Express y PostgreSQL.</li>
+                            <li>Los Artesanos: web con Next.js 16 y más de 90 en Lighthouse.</li>
+                            <li>Uso de herramientas de IA en el desarrollo, documentado en los proyectos.</li>
+                        </ul>
+                    </div>
+                    <div class="hito">
+                        <span class="hito-fecha">2026 · Equipo de 4</span>
+                        <h3>Proyecto Fin de Grado · Decarton</h3>
+                        <p>Backend en Java y Spring Boot y login por roles. Ramas por área, Pull Requests a dev y tareas en
+                            Trello.</p>
+                    </div>
+                    <div class="hito">
+                        <span class="hito-fecha">2024 — 2027</span>
+                        <h3>Técnico Superior en Desarrollo de Aplicaciones Web · CEAC</h3>
+                        <p>Todos los módulos aprobados; finalizando las prácticas y el proyecto final.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STACK -->
+        <section id="stack" class="seccion">
+            <div class="contenedor">
+                <p class="seccion-etiqueta">03 · Stack</p>
+                <h2 class="seccion-titulo">Con qué trabajo</h2>
+                <div class="stack-rejilla">
+                    <div class="stack-grupo">
+                        <h3><i class="fa-solid fa-server"></i> Backend</h3>
+                        <div class="etiquetas">
+                            <span><i class="fa-brands fa-java"></i> Java</span><span>Spring Boot</span><span>Spring Security + JWT</span><span>JPA / Hibernate</span><span><i class="fa-brands fa-node-js"></i> Node.js</span><span>Express</span><span>APIs REST</span>
+                        </div>
+                    </div>
+                    <div class="stack-grupo">
+                        <h3><i class="fa-solid fa-display"></i> Frontend</h3>
+                        <div class="etiquetas">
+                            <span><i class="fa-brands fa-react"></i> React</span><span>Next.js</span><span>TypeScript</span><span><i class="fa-brands fa-js"></i> JavaScript</span><span>Tailwind CSS</span><span>Shadcn UI</span><span><i class="fa-brands fa-html5"></i> HTML5</span><span><i class="fa-brands fa-css3-alt"></i> CSS3</span><span>Vite</span>
+                        </div>
+                    </div>
+                    <div class="stack-grupo">
+                        <h3><i class="fa-solid fa-database"></i> Bases de datos</h3>
+                        <div class="etiquetas">
+                            <span>PostgreSQL</span><span>MySQL</span><span>Neon</span><span>Prisma</span>
+                        </div>
+                    </div>
+                    <div class="stack-grupo">
+                        <h3><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas</h3>
+                        <div class="etiquetas">
+                            <span><i class="fa-brands fa-git-alt"></i> Git</span><span><i class="fa-brands fa-github"></i> GitHub</span><span>Vercel</span><span>Postman</span><span>IntelliJ IDEA</span><span>VS Code</span><span><i class="fa-brands fa-trello"></i> Trello</span><span>Kanban / Agile</span><span>Desarrollo con IA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="seccion">
+            <div class="contenedor">
+                <div class="contacto-caja">
+                    <p class="seccion-etiqueta">04 · Contacto</p>
+                    <h2>¿Hablamos?</h2>
+                    <p>Busco mi primer puesto como desarrollador junior, en remoto o en la Región de Murcia. Si crees que
+                        encajo en tu equipo, escríbeme.</p>
+                    <a href="mailto:ismael30498@gmail.com" class="boton boton-principal"><i class="fa-solid fa-envelope"></i> ismael30498@gmail.com</a>
+                    <div class="contacto-redes">
+                        <a href="https://github.com/isma-PROG8" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="https://www.linkedin.com/in/ismael-garc%C3%ADa-25a944328/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                        <a href="cv/CV_ISMAEL_GARCIA.pdf" target="_blank"><i class="fa-solid fa-file-lines"></i> CV</a>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
-    <footer>
-        <p>© 2026 Ismael García.</p>
 
+    <footer class="pie">
+        <div class="contenedor">
+            <p>© 2026 Ismael García · Hecho con HTML, CSS y JavaScript</p>
+        </div>
     </footer>
+
+    <script>
+        var menuBoton = document.getElementById("menu-boton");
+        var menu = document.getElementById("menu");
+
+        function alternarMenu() {
+            var abierto = menu.classList.toggle("abierto");
+            menuBoton.setAttribute("aria-expanded", abierto);
+        }
+
+        function cerrarMenu() {
+            menu.classList.remove("abierto");
+            menuBoton.setAttribute("aria-expanded", false);
+        }
+
+        menuBoton.addEventListener("click", alternarMenu);
+        menu.querySelectorAll("a").forEach(function (enlace) {
+            enlace.addEventListener("click", cerrarMenu);
+        });
+    </script>
 </body>
 
-</html>
+</html>
